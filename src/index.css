@@ -1,0 +1,198 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #090d18;
+  color: #f4f6ff;
+}
+
+.app {
+  max-width: 600px;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 24px 20px 100px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.logo-icon {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: #8b7cff;
+  color: white;
+  font-size: 20px;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #f7c95c;
+  font-size: 13px;
+}
+
+.avatar {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #20283b;
+  color: white;
+}
+
+.welcome {
+  margin-top: 55px;
+}
+
+.eyebrow,
+.card-label {
+  color: #8b7cff;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+h1 {
+  margin: 16px 0;
+  font-size: clamp(36px, 9vw, 54px);
+  line-height: 1.12;
+  letter-spacing: -2px;
+}
+
+h1 span {
+  color: #9b8cff;
+}
+
+.description,
+.muted {
+  color: #8992a8;
+  line-height: 1.6;
+}
+
+.start-button {
+  width: 100%;
+  margin-top: 25px;
+  padding: 17px;
+  border: 0;
+  border-radius: 14px;
+  background: #8b7cff;
+  color: white;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.start-button span {
+  margin-left: 8px;
+}
+
+.level-card,
+.mission-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 22px;
+  border: 1px solid #252d40;
+  border-radius: 20px;
+  background: #121827;
+}
+
+.level-card {
+  margin-top: 35px;
+}
+
+.level-card h2 {
+  margin: 10px 0;
+  font-size: 20px;
+}
+
+.level-icon {
+  display: grid;
+  place-items: center;
+  width: 55px;
+  height: 55px;
+  border-radius: 16px;
+  background: #25213f;
+  color: #b6aaff;
+  font-weight: 800;
+}
+
+.daily {
+  margin-top: 35px;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.section-heading h2 {
+  font-size: 20px;
+}
+
+.section-heading span {
+  color: #8992a8;
+  font-size: 12px;
+}
+
+.mission-card {
+  gap: 14px;
+}
+
+.mission-icon {
+  font-size: 25px;
+}
+
+.mission-card h3 {
+  margin: 0 0 7px;
+  font-size: 15px;
+}
+
+.mission-card p {
+  margin: 0;
+  color: #8992a8;
+  font-size: 12px;
+}
+
+.arrow {
+  color: #9b8cff;
+}
+
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: space-around;
+  padding: 18px 8px;
+  border-top: 1px solid #252d40;
+  background: #0d1220;
+  color: #8992a8;
+  font-size: 12px;
+}
+
+.bottom-nav .active {
+  color: #a99cff;
+}
