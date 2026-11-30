@@ -1,6 +1,20 @@
-function App() {
-  return (
-    <main className="app">
+  
+  import { useState } from 'react' 
+import Learn from './Learn'
+  function App() {
+    const [page, setPage] = useState('home')
+if (page === 'learn') {
+  return <Learn />
+}
+    return (
+   <main className="app">
+  <section className="learn-page">
+    <h1>Обучение</h1>
+    <p>Добро пожаловать в NEUROSTUDY!</p>
+    <button onClick={() => setPage('home')}>
+      Назад
+    </button>
+  </section>
       <header className="header">
         <div className="logo">
           <span className="logo-icon">N</span>
@@ -24,7 +38,7 @@ function App() {
           Твой персональный путь к свободному английскому.
         </p>
 
-        <button className="start-button">
+        <button className="start-button" onClick={() => setPage('learn')}>
           Начать обучение <span>→</span>
         </button>
       </section>
